@@ -13,7 +13,7 @@
     "@types/homey": "npm:homey-apps-sdk-v3-types@^0.2.2",
     "eslint": "^8.11.0",
     "eslint-config-athom": "^3.0.1",
-    "homey": "^2.0.6"
+    "homey": "^2.34.0"
   },
   "dependencies": {
     "node-fetch": "^2.6.7",
